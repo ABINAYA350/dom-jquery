@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery DOM Manipulation Assignment</title>
+
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f8ff;
+            padding: 30px;
+        }
+        h2 {
+            color: #2a4d9b;
+        }
+        ul {
+            padding: 0;
+        }
+        li {
+            list-style: none;
+            padding: 8px;
+            margin: 5px 0;
+            font-size: 18px;
+            border-radius: 5px;
+        }
+        #output {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>jQuery DOM Manipulation Assignment</h2>
+
+    
+    <ul id="fruitList">
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Cherry</li>
+    </ul>
+
+    <p id="output"></p>
+
+    <script>
+        $(document).ready(function () {
+
+            
+            $("#fruitList li").css("color", "blue");
+
+           
+            $("#fruitList").append("<li>Mango</li>");
+
+           
+            $("#fruitList li:first").css("background", "#ffe066"); 
+            $("#fruitList li:last").css("background", "#b3ffb3");  
+
+            
+            let count = $("#fruitList li").length;
+            $("#output").text("Total items: " + count);
+        });
+    </script>
+
+</body>
+</html>
